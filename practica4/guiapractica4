@@ -1,0 +1,192 @@
+// 1.Contar el número total de palabras
+let texto = "Hola mundo desde Quito"; 
+let palabras = 0;
+for (let i = 0; i < texto.length; i++) {
+  if ( (texto[i] === ' ' || texto[i] === '\n') && i > 0 && texto[i-1] !== ' ' && texto[i-1] !== '\n' ) {
+    palabras++;
+  }
+}
+if (texto.length > 0 && texto[texto.length - 1] !== ' ' && texto[texto.length - 1] !== '\n') {
+  palabras++;
+}
+
+console.log("Número de palabras:", palabras);
+
+
+// 2. Contar signos de puntuación
+let texto = "Hola, ¿cómo estás?."; // Cambiar texto
+let signos = 0;
+for (let j = 0; j < signos.length; j++) {
+    if (texto[i] === signos[j]) {
+      signos++;
+      break; 
+    }
+  }
+
+console.log("Signos de puntuación: " + signos);
+
+// 3.Contar las vocales
+let texto = "Educacion"; 
+let vocales = 0;
+
+for (let i = 0; i < texto.length; i++) {
+  let c = texto[i].toLowerCase();
+  if (c === 'a' || c === 'e' || c === 'i' || c === 'o' || c === 'u') {
+    vocales++;
+  }
+}
+
+console.log("Cantidad de vocales:", vocales);
+
+// 4.Contar los consonantes
+let texto = "Hola";
+let consonantes = 0;
+
+for (let i = 0; i < texto.length; i++) {
+  let c = texto[i].toLowerCase();
+  if ((c >= 'a' && c <= 'z') && !(c === 'a' || c === 'e' || c === 'i' || c === 'o' || c === 'u')) {
+    consonantes++;
+  }
+}
+
+console.log("Cantidad de consonantes:", consonantes);
+
+
+//5.Contar los dígitos
+let texto = "Mi clave es 1234"; 
+let digitos = 0;
+
+for (let i = 0; i < texto.length; i++) {
+  if (texto[i] >= '0' && texto[i] <= '9') {
+    digitos++;
+  }
+}
+
+console.log("Cantidad de dígitos:", digitos);
+
+//6.Contar palabras que empiezan en mayúscula
+let texto = "Hola mundo Bonito"; 
+let palabrasMayus = 0;
+let inicioPalabra = true;
+
+for (let i = 0; i < texto.length; i++) {
+  if (inicioPalabra && texto[i] >= 'A' && texto[i] <= 'Z') {
+    palabrasMayus++;
+  }
+  inicioPalabra = (texto[i] === ' ' || texto[i] === '\n');
+}
+
+console.log("Palabras con mayúscula inicial:", palabrasMayus);
+
+//7.Contar palabras que empiezan en minúscula
+let texto = "hola Mundo bonito"; 
+let palabrasMinus = 0;
+let inicioPalabra = true;
+
+for (let i = 0; i < texto.length; i++) {
+  if (inicioPalabra && texto[i] >= 'a' && texto[i] <= 'z') {
+    palabrasMinus++;
+  }
+  inicioPalabra = (texto[i] === ' ' || texto[i] === '\n');
+}
+
+console.log("Palabras con minúscula inicial:", palabrasMinus);
+
+//8.Contar párrafos
+let texto = "Hola mundo\nEsto es un segundo párrafo";
+let parrafos = 1;
+
+for (let i = 0; i < texto.length; i++) {
+  if (texto[i] === '\n') {
+    parrafos++;
+  }
+}
+
+console.log("Número de párrafos:", parrafos);
+
+//9.Invertir el texto completo
+let texto = "Hola";
+let invertido = "";
+
+for (let i = texto.length - 1; i >= 0; i--) {
+  invertido += texto[i];
+}
+
+console.log("Texto invertido:", invertido);
+
+//10.Contar todos los caracteres
+let texto = "Hola 123!";
+let totalCaracteres = 0;
+
+for (let i = 0; i < texto.length; i++) {
+  totalCaracteres++;
+}
+
+console.log("Total de caracteres:", totalCaracteres);
+
+//11.. Buscar una palabra en el texto
+let texto = "Me gusta programar en JavaScript";
+let palabraBuscar = "programar";
+let existe = false;
+let palabraActual = "";
+
+for (let i = 0; i <= texto.length; i++) {
+  if (i < texto.length && texto[i] !== ' ' && texto[i] !== '\n') {
+    palabraActual += texto[i];
+  } else {
+    if (palabraActual === palabraBuscar) {
+      existe = true;
+      break;
+    }
+    palabraActual = "";
+  }
+}
+
+console.log("La palabra '" + palabraBuscar + "' " + (existe ? "sí" : "no") + " se encuentra en el texto.");
+
+//12.Contar un carácter en el texto
+let texto = "Hola mundo";
+let caracter = "o";
+let contador = 0;
+
+for (let i = 0; i < texto.length; i++) {
+  if (texto[i] === caracter) {
+    contador++;
+  }
+}
+
+console.log("El carácter '" + caracter + "' aparece", contador, "veces.");
+
+//13.Contar caracteres en posiciones pares
+let texto = "Hola";
+let contadorPar = 0;
+
+for (let i = 0; i < texto.length; i += 2) {
+  contadorPar++;
+}
+
+console.log("Caracteres en posiciones pares:", contadorPar);
+
+//14.Contar caracteres en posiciones impares
+let texto = "Hola";
+let contadorImpar = 0;
+
+for (let i = 1; i < texto.length; i += 2) {
+  contadorImpar++;
+}
+
+console.log("Caracteres en posiciones impares:", contadorImpar);
+
+//15.Añadir un texto al inicio o al final
+let texto = "Aprender programación";
+let fragmento = "Hoy";
+let textoInicio = fragmento + " " + texto;
+let textoFinal = texto + " " + fragmento;
+
+console.log("Al inicio:", textoInicio);
+console.log("Al final:", textoFinal);
+
+
+
+
+
